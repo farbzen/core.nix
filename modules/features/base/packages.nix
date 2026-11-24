@@ -15,6 +15,7 @@
       dig
       git
       gum
+      herdr-core
       herdr-desktop
       jq
       killall
@@ -28,6 +29,7 @@
       unzip
       update-systemd-resolved
       wget
+      zellij
       zip
 
       nur.repos.farbzen.hive

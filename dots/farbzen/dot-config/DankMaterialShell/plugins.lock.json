@@ -7,17 +7,17 @@
     },
     "colorPickerDms": {
       "repo": "https://github.com/bernardopg/color-picker-dms",
-      "commit": "b16ec4b3aefddfadac25c94275c4ff494ce1cd62"
+      "commit": "04ab9c4354f8e5fbe966eafc0f0264b7794ef719"
     },
     "dankHyprlandWindows": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankHyprlandWindows",
-      "commit": "be0b733a4036e0d1e5b3a1f11933569e61719be3"
+      "commit": "2a1d1e802d4d3730484b0040a3cee6dd836ba2b4"
     },
     "dankKDEConnect": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankKDEConnect",
-      "commit": "be0b733a4036e0d1e5b3a1f11933569e61719be3"
+      "commit": "2a1d1e802d4d3730484b0040a3cee6dd836ba2b4"
     },
     "dcalUpcoming": {
       "repo": "https://github.com/leoamaro01/dms-dcal",
@@ -25,16 +25,20 @@
     },
     "emojiLauncher": {
       "repo": "https://github.com/devnullvoid/dms-emoji-launcher",
-      "commit": "fc385900e6df292f0a7e5bdda4e3e37169897d7c"
+      "commit": "cd7bbba76c0d9b8da65337de5125659846e1ce5c"
     },
     "usbManager": {
       "repo": "https://github.com/NordicsSys/dms-usb-manager",
       "commit": "483d97c108314b1cf0c5df62141517e79636d937"
     },
+    "wallhavenCarousel": {
+      "repo": "https://github.com/alicercedigital/wallhaven-carousel",
+      "commit": "a2f61b2d0bfa6fb569cabb40d479c957111a5be7"
+    },
     "wallpaperDiscovery": {
       "repo": "https://github.com/lucyfire/dms-plugins",
       "path": "wallpaperDiscovery",
-      "commit": "c99ba77c848721fbb8b8c3307638ea10d5dccdd9"
+      "commit": "bd6303a215db88360294e792533b3cba99a29270"
     }
   }
 }

@@ -10,7 +10,7 @@
       initialHashedPassword = "$y$j9T$rkyx0ZSe78EUS3p/jGW84.$AuAOQ03wPOoFGtFKcdgZWF7IrRGdCS3LUfSnHZrPNd8";
       openssh.authorizedKeys.keys = [
         "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJJ8l7gz/+UAaH3j0osxaJ3ViFojLyA0Tn2jf6pHW2O+"
-        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBVnDE+Rd0FNMbLzyWgd3bsF23RbphJEwOhedRGs6haf"
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIM+mcAyQYZrDL/AYyjRPEYqsZmU3rTyruYjgY2fkiy9e"
       ];
 
       extraGroups = ["networkmanager" "wheel" "dialout" "cdrom" "docker"];

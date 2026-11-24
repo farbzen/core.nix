@@ -69,5 +69,80 @@
   },
   "quickCapture": {
     "enabled": true
+  },
+  "wallpaperCarousel": {
+    "enabled": false
+  },
+  "wallhavenCarousel": {
+    "enabled": true,
+    "tags": {
+      "wallhaven-735k2e.png": [
+        "artwork",
+        "warm",
+        "purple"
+      ],
+      "wallhaven-dgw2xo.jpg": [
+        "digital art",
+        "artwork",
+        "illustration",
+        "drawing",
+        "painting",
+        "digital painting",
+        "fantasy art",
+        "landscape",
+        "dark",
+        "red",
+        "red background",
+        "dragon"
+      ],
+      "wallhaven-1py8lw.jpg": [
+        "BisBiswas",
+        "digital art",
+        "artwork",
+        "illustration",
+        "landscape",
+        "nature",
+        "clouds",
+        "trees",
+        "house",
+        "light post",
+        "night",
+        "nightscape"
+      ],
+      "wallhaven-rdl83w.png": [
+        "digital art",
+        "artwork",
+        "illustration",
+        "city",
+        "futuristic city",
+        "cyberpunk",
+        "city lights",
+        "fantasy city",
+        "bridge"
+      ],
+      "wallhaven-76epz9.jpg": [
+        "artwork",
+        "illustration",
+        "sky",
+        "fantasy art",
+        "Hangmoon"
+      ],
+      "wallhaven-yqwq8x.jpg": [
+        "David Frasheski",
+        "digital art",
+        "artwork",
+        "illustration",
+        "digital painting",
+        "landscape",
+        "daylight",
+        "outdoors",
+        "clouds",
+        "watermarked",
+        "rock formation",
+        "nature"
+      ]
+    },
+    "favorites": [],
+    "topRange": "1y"
   }
 }
