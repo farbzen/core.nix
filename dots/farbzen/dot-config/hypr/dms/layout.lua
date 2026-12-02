@@ -2,8 +2,8 @@
 
 hl.config({
 	general = {
-		gaps_in = 3,
-		gaps_out = 9,
+		gaps_in = 6,
+		gaps_out = 12,
 		border_size = 0,
 		resize_on_border = false,
 		layout = "scrolling",
@@ -15,7 +15,7 @@ hl.config({
 		follow_focus = 1,
 	},
 	decoration = {
-		rounding = 12,
+		rounding = 16,
 		blur = {
 			passes = 2,
 		},

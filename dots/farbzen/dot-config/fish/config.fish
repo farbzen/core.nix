@@ -17,6 +17,7 @@ status is-interactive; and begin
     alias lt 'eza --tree'
     alias y yazi
     alias yy yazi
+    alias zj zellij
 
     # Interactive shell initialisation
     fzf --fish | source

@@ -29,5 +29,8 @@ require("dms.binds")
 require("dms.binds-user")
 require("dms.windowrules")
 
+hl.exec_cmd("dbus-update-activation-environment --systemd XDG_SESSION_TYPE")
+hl.exec_cmd("kdeconnectd")
+
 want("outputs")
 want("startup")

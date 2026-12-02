@@ -4,9 +4,6 @@
 -- DMS-RULE: id=dms-floating-windows, name=DMS Floating Windows
 hl.window_rule({ match = { class = "^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$" }, float = true })
 
--- DMS-RULE: id=dms_rule_2, name=Borderless Terminal
-hl.window_rule({ match = { class = "^(org.wezfurlong.wezterm|Alacritty|zen|com.mitchellh.ghostty|kitty|foot)$" }, border_size = 0 })
-
 -- DMS-RULE: id=dms_rule_3, name=Floating Config
 hl.window_rule({ match = { class = "^(com.saivert.pwvucontrol|nm-connection-editor)$" }, float = true })
 
@@ -21,3 +18,5 @@ hl.window_rule({ match = { class = "^[Ss]team.*$" }, suppress_event = "maximize 
 
 -- DMS-RULE: id=dms-window-opaque, name=DMS Window Opaque
 hl.window_rule({ match = { class = "^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$" }, opaque = true })
+
+hl.window_rule({ match = { title = "Microsoft Teams$" }, float = true, move = { "(monitor_w-window_w-20)", "(monitor_y-window_h-20)" } })

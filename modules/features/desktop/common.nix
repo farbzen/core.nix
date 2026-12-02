@@ -15,6 +15,7 @@
       };
 
       systemPackages = with pkgs; [
+        alacritty
         bazecor
         discord
         foot
