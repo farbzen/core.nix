@@ -2,7 +2,6 @@
 import = ["rose-pine.toml"]
 
 [window]
-opacity = 0.8
 decorations = "Full"
 decorations_theme_variant = "Dark"
 
