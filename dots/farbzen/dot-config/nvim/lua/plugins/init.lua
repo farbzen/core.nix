@@ -3,7 +3,6 @@ return {
   { import = "plugins.blink" },
   { import = "plugins.bufferline" },
   { import = "plugins.cellular-automaton" },
-  { import = "plugins.claudecode" },
   { import = "plugins.colorscheme" },
   { import = "plugins.conform" },
   { import = "plugins.cursorline" },

@@ -13,7 +13,7 @@ check_project() {
 }
 
 open_project() {
-  if [ -d "${1}/.git" ]; then
+  if [ -d "${1}/.git" ] || [ "${1}" == "notes" ]; then
     cd "${1}" || exit 1
     ${TERMINAL} -e nvim
   else

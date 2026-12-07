@@ -20,7 +20,6 @@
           blink-ripgrep-nvim
           bufferline-nvim
           cellular-automaton-nvim
-          claudecode-nvim
           conform-nvim
           crates-nvim
           direnv-vim
