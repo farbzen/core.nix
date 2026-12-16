@@ -30,13 +30,7 @@
           ];
 
           virtualisation.docker.enable = true;
-          services = {
-            logind.settings.Login.HandleLidSwitch = "ignore";
-            openssh = {
-              ports = [8022];
-              openFirewall = false;
-            };
-          };
+          services.logind.settings.Login.HandleLidSwitch = "ignore";
         }
       )
     ];

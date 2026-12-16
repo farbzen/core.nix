@@ -12,7 +12,7 @@ return {
         },
         close_if_last_window = true,
         window = {
-          position = "float",
+          position = "left",
           mappings = {
             ["l"] = "open",
             ["h"] = "close_node",

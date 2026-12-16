@@ -21,6 +21,12 @@ return {
         end,
         offsets = {
           {
+            filetype = "neo-tree",
+            text = "File Explorer",
+            text_align = "left",
+            separator = true,
+          },
+          {
             filetype = "neotest-summary",
             text = "Tests",
             text_align = "left",
