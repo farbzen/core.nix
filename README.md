@@ -41,7 +41,7 @@ The repository consists of the following parts:
   `modules/users/`.
 - **Neovim** – a fully wrapped Neovim with plugins, LSPs and formatters, built
   with [nix-wrapper-modules](https://github.com/BirdeeHub/nix-wrapper-modules).
-  The code lives in `modules/features/editor/neovim.nix`, the Lua config in
+  The code lives in `modules/features/neovim.nix`, the Lua config in
   `dots/farbzen/dot-config/nvim/`.
 - **Dotfiles** – user configuration (Hyprland, DankMaterialShell, fish, kitty,
   foot, tmux, yazi, …) managed with
@@ -53,7 +53,7 @@ The repository consists of the following parts:
 
 | Host     | Purpose                                                      |
 | -------- | ------------------------------------------------------------ |
-| `omegon` | Main workstation: Hyprland, Steam, QEMU, Docker, SSH, VPNs   |
+| `omegon` | Main workstation: Hyprland, Steam, Docker, VPNs              |
 | `corax`  | Laptop with NVIDIA PRIME offload: Hyprland, Steam, WireGuard |
 | `vulkan` | GNOME desktop with NVIDIA and Steam                          |
 
@@ -61,7 +61,7 @@ The repository consists of the following parts:
 
 - **Modular hosts**: every feature is a `nixosModules.*` entry and can be
   imported by any host.
-- **Shared base**: `baseConfig` bundles audio, locale, shell, editor, tmux,
+- **Shared base**: `base` bundles firmware, locale, shell, editor, tmux,
   networking and Nix settings for every machine.
 - **Declarative disks**: disko layouts make reinstalls reproducible.
 - **Encrypted secrets**: OpenVPN and WireGuard configs are rendered from sops

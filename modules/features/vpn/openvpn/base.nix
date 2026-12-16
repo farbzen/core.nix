@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.vpnOpenVPN = {
+  flake.nixosModules.openVPN = {
     config,
     pkgs,
     ...

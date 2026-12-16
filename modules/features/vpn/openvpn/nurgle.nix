@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.vpnOpenVPNNurgle = {config, ...}: let
+  flake.nixosModules.openVPNNurgle = {config, ...}: let
     configFile = "openvpn-nurgle.conf";
     sopsFile = ../../../../.secrets/openvpn.yaml;
   in {

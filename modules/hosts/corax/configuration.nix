@@ -6,12 +6,12 @@
   flake.nixosConfigurations.corax = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
     modules = [
-      self.nixosModules.baseConfig
+      self.nixosModules.base
       self.nixosModules.bootEfi
       self.nixosModules.desktopHyprlandDux
-      self.nixosModules.gamingSteam
+      self.nixosModules.steam
       self.nixosModules.graphicsNvidia
-      self.nixosModules.vpnWireguardTerra
+      self.nixosModules.wireguardTerra
 
       ./_disko-config.nix
 

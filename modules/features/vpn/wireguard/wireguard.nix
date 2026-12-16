@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.vpnWireguardTerra = {config, ...}: let
+  flake.nixosModules.wireguardTerra = {config, ...}: let
     configFile = "wg-terra.conf";
     sopsFile = ../../../../.secrets/wireguard.yaml;
   in {

@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.vpnOpenVPNTzeentch= {config, ...}: let
+  flake.nixosModules.openVPNTzeentch = {config, ...}: let
     configFile = "openvpn-tzeentch.conf";
     sopsFile = ../../../../.secrets/openvpn.yaml;
   in {

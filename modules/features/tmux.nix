@@ -1,7 +1,7 @@
 {
-  flake.nixosModules.muxTmux = {pkgs, ...}: {
+  flake.nixosModules.tmux = {pkgs, ...}: {
     programs.tmux = {
-          enable = true;
+      enable = true;
       extraConfig = ''
         set-option -gq allow-passthrough on
         set -g @tmux-dotbar-bg default

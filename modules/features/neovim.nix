@@ -1,6 +1,6 @@
 {self, ...}: {
   flake = {
-    nixosModules.editorNeovim = {pkgs, ...}: {
+    nixosModules.neovim = {pkgs, ...}: {
       environment = {
         systemPackages = [self.packages.${pkgs.stdenv.hostPlatform.system}.neovim];
         variables.EDITOR = "nvim";

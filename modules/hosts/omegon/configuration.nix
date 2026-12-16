@@ -6,15 +6,13 @@
   flake.nixosConfigurations.omegon = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
     modules = [
-      self.nixosModules.baseConfig
+      self.nixosModules.base
       self.nixosModules.bootEfi
       self.nixosModules.desktopHyprlandDux
-      self.nixosModules.gamingSteam
-      self.nixosModules.serviceSSH
-      self.nixosModules.vmQemu
-      self.nixosModules.vpnOpenVPNTzeentch
-      self.nixosModules.vpnOpenVPNNurgle
-      self.nixosModules.vpnWireguardTerra
+      self.nixosModules.steam
+      self.nixosModules.openVPNTzeentch
+      self.nixosModules.openVPNNurgle
+      self.nixosModules.wireguardTerra
 
       ./_disko-config.nix
 

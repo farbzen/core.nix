@@ -1,5 +1,5 @@
 {
-  flake.nixosModules.shellFish = {
+  flake.nixosModules.fish = {
     programs = {
       fish.enable = true;
       yazi.enable = true;
